@@ -1,0 +1,6 @@
+artifact_location: mlflow-artifacts:/217663293847554398
+creation_time: 1760717478394
+experiment_id: '217663293847554398'
+last_update_time: 1760717478394
+lifecycle_stage: active
+name: Iris RandomForest Experiment

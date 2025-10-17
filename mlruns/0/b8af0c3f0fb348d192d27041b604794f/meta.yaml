@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/0/b8af0c3f0fb348d192d27041b604794f/artifacts
+end_time: 1760673874176
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: b8af0c3f0fb348d192d27041b604794f
+run_name: traveling-conch-825
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1760673873940
+status: 3
+tags: []
+user_id: Ujjwal kaushik

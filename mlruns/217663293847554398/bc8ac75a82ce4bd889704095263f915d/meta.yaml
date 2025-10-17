@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/217663293847554398/bc8ac75a82ce4bd889704095263f915d/artifacts
+end_time: 1760717687367
+entry_point_name: ''
+experiment_id: '217663293847554398'
+lifecycle_stage: active
+run_id: bc8ac75a82ce4bd889704095263f915d
+run_name: grandiose-swan-187
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1760717665699
+status: 3
+tags: []
+user_id: Ujjwal kaushik

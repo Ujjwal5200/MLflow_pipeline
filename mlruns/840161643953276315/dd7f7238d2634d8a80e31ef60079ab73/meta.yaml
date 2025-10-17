@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/840161643953276315/dd7f7238d2634d8a80e31ef60079ab73/artifacts
+end_time: 1760678087697
+entry_point_name: ''
+experiment_id: '840161643953276315'
+lifecycle_stage: active
+run_id: dd7f7238d2634d8a80e31ef60079ab73
+run_name: charming-kit-670
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1760678086762
+status: 4
+tags: []
+user_id: Ujjwal kaushik

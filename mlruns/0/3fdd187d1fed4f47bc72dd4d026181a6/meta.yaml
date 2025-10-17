@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/0/3fdd187d1fed4f47bc72dd4d026181a6/artifacts
+end_time: 1760674063632
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 3fdd187d1fed4f47bc72dd4d026181a6
+run_name: magnificent-cat-131
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1760674063420
+status: 3
+tags: []
+user_id: Ujjwal kaushik

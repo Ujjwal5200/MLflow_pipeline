@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/217663293847554398/68a0caf96f224d3e9129544e5a7e1d49/artifacts
+end_time: 1760717621299
+entry_point_name: ''
+experiment_id: '217663293847554398'
+lifecycle_stage: active
+run_id: 68a0caf96f224d3e9129544e5a7e1d49
+run_name: spiffy-kit-585
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1760717603058
+status: 3
+tags: []
+user_id: Ujjwal kaushik

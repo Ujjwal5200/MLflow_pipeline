@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/840161643953276315/cb3f9e8b01af4692b7f1475c9d6d4b3f/artifacts
+end_time: 1760678174438
+entry_point_name: ''
+experiment_id: '840161643953276315'
+lifecycle_stage: active
+run_id: cb3f9e8b01af4692b7f1475c9d6d4b3f
+run_name: carefree-worm-768
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1760678161857
+status: 3
+tags: []
+user_id: Ujjwal kaushik

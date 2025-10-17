@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/840161643953276315/205eb6a6a83140539b9d816519f38b84/artifacts
+end_time: 1760678264488
+entry_point_name: ''
+experiment_id: '840161643953276315'
+lifecycle_stage: active
+run_id: 205eb6a6a83140539b9d816519f38b84
+run_name: awesome-lamb-50
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1760678251489
+status: 3
+tags: []
+user_id: Ujjwal kaushik

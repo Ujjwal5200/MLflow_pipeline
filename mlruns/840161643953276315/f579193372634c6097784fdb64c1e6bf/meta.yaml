@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/840161643953276315/f579193372634c6097784fdb64c1e6bf/artifacts
+end_time: 1760678127810
+entry_point_name: ''
+experiment_id: '840161643953276315'
+lifecycle_stage: active
+run_id: f579193372634c6097784fdb64c1e6bf
+run_name: secretive-turtle-672
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1760678127217
+status: 4
+tags: []
+user_id: Ujjwal kaushik
