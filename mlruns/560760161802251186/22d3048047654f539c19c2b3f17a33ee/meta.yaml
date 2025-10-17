@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/Ujjwal%20kaushik/Desktop/MLops/MLflow_pipeline/mlruns/560760161802251186/22d3048047654f539c19c2b3f17a33ee/artifacts
+end_time: 1760727756533
+entry_point_name: ''
+experiment_id: '560760161802251186'
+lifecycle_stage: active
+run_id: 22d3048047654f539c19c2b3f17a33ee
+run_name: capricious-shad-184
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1760727756464
+status: 3
+tags: []
+user_id: Ujjwal kaushik

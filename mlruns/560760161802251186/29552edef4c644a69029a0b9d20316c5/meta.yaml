@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/Ujjwal%20kaushik/Desktop/MLops/MLflow_pipeline/mlruns/560760161802251186/29552edef4c644a69029a0b9d20316c5/artifacts
+end_time: 1760727757065
+entry_point_name: ''
+experiment_id: '560760161802251186'
+lifecycle_stage: active
+run_id: 29552edef4c644a69029a0b9d20316c5
+run_name: bold-whale-944
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1760727757001
+status: 3
+tags: []
+user_id: Ujjwal kaushik

@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/Ujjwal%20kaushik/Desktop/MLops/MLflow_pipeline/mlruns/560760161802251186/adac604b985440e79331daade08c8b04/artifacts
+end_time: 1760727034396
+entry_point_name: ''
+experiment_id: '560760161802251186'
+lifecycle_stage: active
+run_id: adac604b985440e79331daade08c8b04
+run_name: whimsical-ram-365
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1760727006826
+status: 3
+tags: []
+user_id: Ujjwal kaushik

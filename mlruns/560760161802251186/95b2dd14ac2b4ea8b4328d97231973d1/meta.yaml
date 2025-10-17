@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/Ujjwal%20kaushik/Desktop/MLops/MLflow_pipeline/mlruns/560760161802251186/95b2dd14ac2b4ea8b4328d97231973d1/artifacts
+end_time: 1760727756979
+entry_point_name: ''
+experiment_id: '560760161802251186'
+lifecycle_stage: active
+run_id: 95b2dd14ac2b4ea8b4328d97231973d1
+run_name: crawling-ant-503
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1760727756913
+status: 3
+tags: []
+user_id: Ujjwal kaushik

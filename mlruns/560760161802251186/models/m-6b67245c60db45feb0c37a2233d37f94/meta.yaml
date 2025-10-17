@@ -1,0 +1,10 @@
+artifact_location: file:///C:/Users/Ujjwal%20kaushik/Desktop/MLops/MLflow_pipeline/mlruns/560760161802251186/models/m-6b67245c60db45feb0c37a2233d37f94/artifacts
+creation_timestamp: 1760727018008
+experiment_id: '560760161802251186'
+last_updated_timestamp: 1760727027333
+model_id: m-6b67245c60db45feb0c37a2233d37f94
+model_type: null
+name: model
+source_run_id: 3a4b6670f56447fbbeaee7cbc74b938f
+status: 2
+status_message: null

@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/Ujjwal%20kaushik/Desktop/MLops/MLflow_pipeline/mlruns/560760161802251186/97721a31b5134ef6b6e2d32e5770edcb/artifacts
+end_time: 1760727755735
+entry_point_name: ''
+experiment_id: '560760161802251186'
+lifecycle_stage: active
+run_id: 97721a31b5134ef6b6e2d32e5770edcb
+run_name: masked-hen-818
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1760727755669
+status: 3
+tags: []
+user_id: Ujjwal kaushik

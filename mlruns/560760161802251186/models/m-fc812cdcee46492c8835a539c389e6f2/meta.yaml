@@ -1,0 +1,10 @@
+artifact_location: file:///C:/Users/Ujjwal%20kaushik/Desktop/MLops/MLflow_pipeline/mlruns/560760161802251186/models/m-fc812cdcee46492c8835a539c389e6f2/artifacts
+creation_timestamp: 1760727748270
+experiment_id: '560760161802251186'
+last_updated_timestamp: 1760727753770
+model_id: m-fc812cdcee46492c8835a539c389e6f2
+model_type: null
+name: best_estimator
+source_run_id: 991f9fa781ec4bc6a6b0db961fbec55f
+status: 2
+status_message: null

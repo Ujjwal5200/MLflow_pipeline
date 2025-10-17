@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/Ujjwal%20kaushik/Desktop/MLops/MLflow_pipeline/mlruns/560760161802251186/693e6680308f42379ee2db7c29e62f32/artifacts
+end_time: 1760727755547
+entry_point_name: ''
+experiment_id: '560760161802251186'
+lifecycle_stage: active
+run_id: 693e6680308f42379ee2db7c29e62f32
+run_name: mercurial-croc-50
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1760727755472
+status: 3
+tags: []
+user_id: Ujjwal kaushik

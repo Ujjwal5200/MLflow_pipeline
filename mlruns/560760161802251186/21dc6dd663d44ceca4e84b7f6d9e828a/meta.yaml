@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/Ujjwal%20kaushik/Desktop/MLops/MLflow_pipeline/mlruns/560760161802251186/21dc6dd663d44ceca4e84b7f6d9e828a/artifacts
+end_time: 1760727756185
+entry_point_name: ''
+experiment_id: '560760161802251186'
+lifecycle_stage: active
+run_id: 21dc6dd663d44ceca4e84b7f6d9e828a
+run_name: efficient-tern-602
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1760727756118
+status: 3
+tags: []
+user_id: Ujjwal kaushik

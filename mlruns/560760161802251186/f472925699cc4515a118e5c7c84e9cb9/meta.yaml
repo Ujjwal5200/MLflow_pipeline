@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/Ujjwal%20kaushik/Desktop/MLops/MLflow_pipeline/mlruns/560760161802251186/f472925699cc4515a118e5c7c84e9cb9/artifacts
+end_time: 1760727755367
+entry_point_name: ''
+experiment_id: '560760161802251186'
+lifecycle_stage: active
+run_id: f472925699cc4515a118e5c7c84e9cb9
+run_name: caring-lynx-982
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1760727755299
+status: 3
+tags: []
+user_id: Ujjwal kaushik

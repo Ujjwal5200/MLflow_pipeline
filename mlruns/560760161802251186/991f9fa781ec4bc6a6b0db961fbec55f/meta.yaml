@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/Ujjwal%20kaushik/Desktop/MLops/MLflow_pipeline/mlruns/560760161802251186/991f9fa781ec4bc6a6b0db961fbec55f/artifacts
+end_time: 1760727757538
+entry_point_name: ''
+experiment_id: '560760161802251186'
+lifecycle_stage: active
+run_id: 991f9fa781ec4bc6a6b0db961fbec55f
+run_name: melodic-hound-78
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1760727725727
+status: 3
+tags: []
+user_id: Ujjwal kaushik

@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/Ujjwal%20kaushik/Desktop/MLops/MLflow_pipeline/mlruns/560760161802251186/f3264daca9824d208c08e1b7ed6f4361/artifacts
+end_time: 1760727754959
+entry_point_name: ''
+experiment_id: '560760161802251186'
+lifecycle_stage: active
+run_id: f3264daca9824d208c08e1b7ed6f4361
+run_name: luminous-gnat-406
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1760727754885
+status: 3
+tags: []
+user_id: Ujjwal kaushik

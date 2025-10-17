@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/Ujjwal%20kaushik/Desktop/MLops/MLflow_pipeline/mlruns/560760161802251186/3a4b6670f56447fbbeaee7cbc74b938f/artifacts
+end_time: 1760727034658
+entry_point_name: ''
+experiment_id: '560760161802251186'
+lifecycle_stage: active
+run_id: 3a4b6670f56447fbbeaee7cbc74b938f
+run_name: dapper-snail-251
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1760727006826
+status: 3
+tags: []
+user_id: Ujjwal kaushik

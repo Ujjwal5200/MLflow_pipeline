@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/Ujjwal%20kaushik/Desktop/MLops/MLflow_pipeline/mlruns/560760161802251186/18a7488084f1458d95d5bbf2693473e9/artifacts
+end_time: 1760727755452
+entry_point_name: ''
+experiment_id: '560760161802251186'
+lifecycle_stage: active
+run_id: 18a7488084f1458d95d5bbf2693473e9
+run_name: nebulous-rook-582
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1760727755388
+status: 3
+tags: []
+user_id: Ujjwal kaushik

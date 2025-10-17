@@ -1,0 +1,6 @@
+artifact_location: file:///C:/Users/Ujjwal%20kaushik/Desktop/MLops/MLflow_pipeline/mlruns/560760161802251186
+creation_time: 1760727006404
+experiment_id: '560760161802251186'
+last_update_time: 1760727006404
+lifecycle_stage: active
+name: Breast Cancer RandomForest Hyperparameter Tuning

@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/Ujjwal%20kaushik/Desktop/MLops/MLflow_pipeline/mlruns/560760161802251186/b62949d7615f4e509ae2a1b193c456e4/artifacts
+end_time: 1760727754218
+entry_point_name: ''
+experiment_id: '560760161802251186'
+lifecycle_stage: active
+run_id: b62949d7615f4e509ae2a1b193c456e4
+run_name: rumbling-swan-317
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1760727754142
+status: 3
+tags: []
+user_id: Ujjwal kaushik

@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/Ujjwal%20kaushik/Desktop/MLops/MLflow_pipeline/mlruns/560760161802251186/1a7fc56d397849b19f4ca0d3d5e64329/artifacts
+end_time: 1760727034396
+entry_point_name: ''
+experiment_id: '560760161802251186'
+lifecycle_stage: active
+run_id: 1a7fc56d397849b19f4ca0d3d5e64329
+run_name: funny-goat-933
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1760727006826
+status: 3
+tags: []
+user_id: Ujjwal kaushik

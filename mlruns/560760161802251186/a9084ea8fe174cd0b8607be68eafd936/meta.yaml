@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/Ujjwal%20kaushik/Desktop/MLops/MLflow_pipeline/mlruns/560760161802251186/a9084ea8fe174cd0b8607be68eafd936/artifacts
+end_time: 1760727754852
+entry_point_name: ''
+experiment_id: '560760161802251186'
+lifecycle_stage: active
+run_id: a9084ea8fe174cd0b8607be68eafd936
+run_name: thoughtful-pug-908
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1760727754776
+status: 3
+tags: []
+user_id: Ujjwal kaushik

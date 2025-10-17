@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/Ujjwal%20kaushik/Desktop/MLops/MLflow_pipeline/mlruns/560760161802251186/280726cd5e7447ccaa4ee19672f19105/artifacts
+end_time: 1760727755059
+entry_point_name: ''
+experiment_id: '560760161802251186'
+lifecycle_stage: active
+run_id: 280726cd5e7447ccaa4ee19672f19105
+run_name: debonair-mink-501
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1760727754985
+status: 3
+tags: []
+user_id: Ujjwal kaushik

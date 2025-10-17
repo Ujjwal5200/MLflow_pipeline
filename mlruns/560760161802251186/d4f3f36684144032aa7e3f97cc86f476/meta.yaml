@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/Ujjwal%20kaushik/Desktop/MLops/MLflow_pipeline/mlruns/560760161802251186/d4f3f36684144032aa7e3f97cc86f476/artifacts
+end_time: 1760727034396
+entry_point_name: ''
+experiment_id: '560760161802251186'
+lifecycle_stage: active
+run_id: d4f3f36684144032aa7e3f97cc86f476
+run_name: skillful-hawk-353
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1760727006826
+status: 3
+tags: []
+user_id: Ujjwal kaushik
